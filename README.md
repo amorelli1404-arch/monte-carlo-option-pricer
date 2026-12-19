@@ -80,7 +80,7 @@ Simulation conditions: $S_0 = 100$, $K = 100$, $r = 5\%$, $\sigma = 20\%$, $T = 
 
 1. Clone Repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/monte-carlo-option-pricer.git
+git clone https://github.com/amorelli1404-arch/monte-carlo-option-pricer.git
 cd monte-carlo-option-pricer
 ```
 
